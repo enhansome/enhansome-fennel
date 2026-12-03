@@ -19,7 +19,7 @@
             "open_issues": 29,
             "owner": "nyoom-engineering",
             "repo": "nyoom.nvim",
-            "stars": 1651,
+            "stars": 1653,
             "topics": [
               "dotfiles",
               "lua",
@@ -147,7 +147,7 @@
                 "open_issues": 0,
                 "owner": "rktjmp",
                 "repo": "hotpot.nvim",
-                "stars": 403,
+                "stars": 402,
                 "topics": [
                   "carl-weathers",
                   "fennel",
@@ -363,7 +363,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:25:37.821Z",
+    "last_updated": "2026-12-03T08:59:37.850Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Fennel",
